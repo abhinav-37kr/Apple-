@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+src/input.css
+
+# Build output folders (if Tailwind builds CSS here)
+dist/
+build/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+
+# Optional: lock file if you don't want to push it (usually keep it)
+# package-lock.json
